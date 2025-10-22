@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about GymPro and our team">
+    <meta property="og:title" content="GymPro - About Us">
+    <meta property="og:description" content="Meet the team behind GymPro">
+    <title>GymPro - About Us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00A676',
+                        secondary: '#055C9D',
+                        accent: '#FFD700'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-body">
+    <header class="fixed top-0 w-full bg-white/90 backdrop-blur-md shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="text-2xl font-bold text-neutral-900">GymPro</a>
+            <nav class="hidden md:flex gap-8 text-neutral-700">
+                <a href="#" class="hover:text-primary">Home</a>
+                <a href="#" class="hover:text-primary">About</a>
+                <a href="#" class="hover:text-primary">Services</a>
+                <a href="#" class="hover:text-primary">Contact</a>
+            </nav>
+            <a href="#contact" class="bg-primary text-white px-6 py-2 rounded-full hover:scale-105">Get Started</a>
+            <button class="md:hidden">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="flex flex-col md:flex-row items-center md:items-start max-w-6xl mx-auto px-6 py-20">
+            <img src="https://images.unsplash.com/photo-1597076537061-a6b58163aa45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwzfHxHeW0lMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzYxMTA5MjA2fDA&ixlib=rb-4.1.0&q=80&w=1080" class="w-full md:w-1/2 rounded-2xl shadow-lg mb-8 md:mb-0 md:mr-8" alt="Gym interior">
+            <div class="text-lg text-neutral-600">
+                <h2 class="text-4xl font-bold mb-4">Our Story</h2>
+                <p>Founded in 2021, GymPro emerged from a desire to create a fitness space that combines cutting-edge technology with a community-focused approach. Our mission is to inspire and empower individuals to achieve their fitness goals in a welcoming environment.</p>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-24 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-16">
+            <div class="w-full rounded-lg shadow-md">
+                <img src="https://pixabay.com/get/g154d32b1526c18eade054c89e8a55f279a07acd16f5b8a1fdccfa97978e63536b8f5ee62f06947ced4978a75d738cb7eb9b90942c57f5f6b42b413e09e58782c_640.jpg" class="w-full rounded-lg shadow-md" alt="Team member 1">
+                <h4 class="text-lg font-bold mt-4">Alex Johnson</h4>
+                <p class="text-sm text-primary">CEO & Founder</p>
+                <p class="text-sm text-neutral-600 mt-2">With over 15 years of experience in the fitness industry, Alex is committed to helping GymPro members achieve their goals.</p>
+            </div>
+            <div class="w-full rounded-lg shadow-md">
+                <img src="https://pixabay.com/get/ge1466b8c0dac822a631ec21394a1662a5284652e170337fbf6d8af3add7f2f67e739c1b362bcfe1b865e5457d6282da1c5ff4820c4462e890da081a85414a4a4_640.jpg" class="w-full rounded-lg shadow-md" alt="Team member 2">
+                <h4 class="text-lg font-bold mt-4">Jamie Lee</h4>
+                <p class="text-sm text-primary">Head Trainer</p>
+                <p class="text-sm text-neutral-600 mt-2">Jamie is a certified personal trainer and nutritionist who designs personalized workout plans for our members.</p>
+            </div>
+            <div class="w-full rounded-lg shadow-md">
+                <img src="https://images.pexels.com/photos/6646855/pexels-photo-6646855.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full rounded-lg shadow-md" alt="Team member 3">
+                <h4 class="text-lg font-bold mt-4">Taylor Smith</h4>
+                <p class="text-sm text-primary">Operations Manager</p>
+                <p class="text-sm text-neutral-600 mt-2">Taylor ensures the smooth operation of GymPro, coordinating between teams to enhance member experience.</p>
+            </div>
+            <div class="w-full rounded-lg shadow-md">
+                <img src="https://source.unsplash.com/random/1600x900/?Team,member,4" class="w-full rounded-lg shadow-md" alt="Team member 4">
+                <h4 class="text-lg font-bold mt-4">Chris Reyes</h4>
+                <p class="text-sm text-primary">Marketing Director</p>
+                <p class="text-sm text-neutral-600 mt-2">Chris leads our marketing efforts with innovative strategies to engage our community and reach new audiences.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-neutral-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="space-y-4">
+                <h4 class="font-bold">Company</h4>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors">About</a>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors">Careers</a>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-bold">Support</h4>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors">Contact</a>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors">FAQs</a>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-bold">Legal</h4>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors">Terms of Service</a>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-bold">Connect</h4>
+                <div class="flex gap-4 text-2xl">
+                    <a href="#" class="hover:text-primary">🔗</a>
+                    <a href="#" class="hover:text-primary">🔗</a>
+                    <a href="#" class="hover:text-primary">🔗</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
