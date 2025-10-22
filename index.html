@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to GymPro - Where Fitness Meets Modernity">
+    <meta property="og:title" content="GymPro - Home">
+    <meta property="og:description" content="Explore GymPro's modern fitness experience">
+    <title>GymPro - Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00A676',
+                        secondary: '#055C9D',
+                        accent: '#FFD700'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-body">
+    <header class="fixed top-0 w-full bg-white/90 backdrop-blur-md shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="text-2xl font-bold text-neutral-900">GymPro</a>
+            <nav class="hidden md:flex gap-8 text-neutral-700">
+                <a href="#" class="hover:text-primary">Home</a>
+                <a href="#" class="hover:text-primary">About</a>
+                <a href="#" class="hover:text-primary">Services</a>
+                <a href="#" class="hover:text-primary">Contact</a>
+            </nav>
+            <a href="#contact" class="bg-primary text-white px-6 py-2 rounded-full hover:scale-105">Get Started</a>
+            <button class="md:hidden">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.pexels.com/photos/8341897/pexels-photo-8341897.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-full object-cover" alt="Hero background">
+                <div class="absolute inset-0 bg-gradient-to-r from-neutral-900/80 to-neutral-900/40"></div>
+            </div>
+            <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+                <h1 class="text-5xl md:text-7xl font-bold text-white mb-6">Welcome to GymPro</h1>
+                <p class="text-xl md:text-2xl text-gray-200 mb-8">Experience the future of fitness at GymPro</p>
+                <a href="#contact" class="inline-block bg-gradient-to-r from-primary to-secondary text-white px-10 py-4 rounded-full font-semibold text-lg hover:scale-105 hover:shadow-2xl transition-all duration-300">Get Started</a>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-24 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="text-accent text-4xl mb-4">🏋️</div>
+                <h3 class="text-xl font-bold mb-2">State-of-the-Art Equipment</h3>
+                <p class="text-base text-neutral-600">Our gym is equipped with the latest technology and equipment to enhance your workout experience.</p>
+                <a href="#" class="text-primary hover:underline mt-4 inline-block">Learn More</a>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="text-accent text-4xl mb-4">🧘‍♂️</div>
+                <h3 class="text-xl font-bold mb-2">Expert Trainers</h3>
+                <p class="text-base text-neutral-600">Our trainers are certified professionals who are dedicated to helping you achieve your fitness goals.</p>
+                <a href="#" class="text-primary hover:underline mt-4 inline-block">Meet Our Team</a>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="text-accent text-4xl mb-4">🗓️</div>
+                <h3 class="text-xl font-bold mb-2">Flexible Schedules</h3>
+                <p class="text-base text-neutral-600">We offer a variety of classes and flexible schedules to fit your lifestyle.</p>
+                <a href="#" class="text-primary hover:underline mt-4 inline-block">View Schedule</a>
+            </div>
+        </section>
+
+        <section class="p-16">
+            <div class="carousel">
+                <div class="w-full rounded-lg shadow-md">
+                    <img src="https://images.unsplash.com/photo-1604608619749-7dc84887834f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwxfHxwZXJzb24xfGVufDB8MHx8fDE3NjExMDkyMDR8MA&ixlib=rb-4.1.0&q=80&w=1080" class="w-16 h-16 rounded-full mb-4" alt="Testimonial 1">
+                    <blockquote class="text-xl italic">"GymPro has completely transformed my fitness journey. The facilities are top-notch and the staff is incredibly supportive."</blockquote>
+                    <cite class="block mt-2 text-neutral-500">Jane Doe</cite>
+                </div>
+                <div class="w-full rounded-lg shadow-md">
+                    <img src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-16 h-16 rounded-full mb-4" alt="Testimonial 2">
+                    <blockquote class="text-xl italic">"I love the variety of classes available. The trainers are highly knowledgeable and always motivating."</blockquote>
+                    <cite class="block mt-2 text-neutral-500">John Smith</cite>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-neutral-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="space-y-4">
+                <h4 class="font-bold">Company</h4>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors">About</a>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors">Careers</a>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-bold">Support</h4>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors">Contact</a>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors">FAQs</a>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-bold">Legal</h4>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors">Terms of Service</a>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-bold">Connect</h4>
+                <div class="flex gap-4 text-2xl">
+                    <a href="#" class="hover:text-primary">🔗</a>
+                    <a href="#" class="hover:text-primary">🔗</a>
+                    <a href="#" class="hover:text-primary">🔗</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
